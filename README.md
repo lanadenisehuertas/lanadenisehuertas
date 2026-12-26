@@ -108,7 +108,7 @@ An arcade-style educational game originally created with my college team in Java
 
 ```yaml
 name: Lana Denise Huertas
-role: UI/UX Design Intern at Eden Holdings Philippines Inc.
+role: Intern at GCash (Mynt)
 education: BS Computer Science — Software Engineering
 graduation: July 2027
 recognition: Elite Scholar and DOST Scholar
@@ -145,8 +145,10 @@ focus:
 
 <br />
 
-**UI/UX Design Intern** · Eden Holdings Philippines Inc. — Makati · *Aug 2026 – Present*
-Wireframes, user flows, and interactive Figma prototypes for web and mobile. Maintains institutional design systems and UI component libraries alongside cross-functional development teams, and folds AI tooling into ideation and user research to move from stakeholder requirements to accessible, high-quality experiences faster.
+**Intern** · GCash (Mynt) · *Dec 2026 – Present*
+
+**UI/UX Design Intern** · Eden Holdings Philippines Inc. — Makati · *Aug 2026 – Dec 2026*
+Wireframes, user flows, and interactive Figma prototypes for web and mobile. Maintained institutional design systems and UI component libraries alongside cross-functional development teams, and folded AI tooling into ideation and user research to move from stakeholder requirements to accessible, high-quality experiences faster.
 
 **Freelance Graphic Designer & Video Editor** · Remote — Philippines · *2023 – Aug 2026*
 Branded visual assets and marketing material for clients across several industries, with close attention to typography, hierarchy, and layout consistency.
